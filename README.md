@@ -13,7 +13,7 @@
 
 ###
 
-<p align="left">👩‍💻 Hi, I'm Pujitha!<br><br>🎓 A Computer Science and Engineering (CSM) student passionate about turning ideas into impactful innovations.<br>💡 Skilled in Java, SQL, Frontend development, and cloud technologies like Microsoft Azure AI Fundamentals.<br>🤖 Strong interest in AI, Machine Learning, Data Science, and building cloud-powered intelligent applications.<br><br>🚀 About Me<br>🌱 Currently learning - AWS Cloud & Generative AI.<br>🛠 Working on projects - Full Stack (MERN) and AI-driven solutions. <br>🎯 Career Goal: To become an Associate Software Engineer, leveraging AI & cloud to solve real-world problems  <br>🤝 Open to collaboration on AI/ML projects, data science workflows, and innovative web apps.</p>
+<p align="left">👩‍💻 Hi, I'm Pujitha!<br><br>🎓 A Computer Science and Engineering (CSM) student passionate about turning ideas into impactful innovations.<br>💡 Skilled in Java, SQL, Frontend development, and cloud technologies like Microsoft Azure AI Fundamentals, Salesforce, ServiceNow.<br>🤖 Strong interest in AI, Machine Learning, Data Science, and building cloud-powered intelligent applications.<br><br>🚀 About Me<br>🌱 Currently learning - AWS Cloud & Generative AI.<br>🛠 Working on projects - Full Stack (MERN) and AI-driven solutions. <br>🎯 Career Goal: To become an Associate Software Engineer, leveraging AI & cloud to solve real-world problems  <br>🤝 Open to collaboration on AI/ML projects, data science workflows, and innovative web apps.</p>
 
 ###
 
