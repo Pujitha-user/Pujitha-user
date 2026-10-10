@@ -79,7 +79,7 @@
 <div align="left">
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/pujitha-vangala-279968259/)  
-- 🖥️ [Resume](https://drive.google.com/file/d/1JuK298a4NhzeoS7Ww95eJHJWHr_XDl0g/view?usp=drivesdk)  
+- 🖥️ [Resume](https://drive.google.com/file/d/1tM46BC9IzJBfasLm2h436xR8D5AojgKa/view?usp=sharing)  
 - ✉️ [Emailto]: pujitha.puja.reddy@gmail.com  
 
 
